@@ -1,0 +1,5 @@
+Alice Smith, 2026-05-15, 150.00
+Bob Jones, 2026-05-16, 45.50
+Charlie Brown, 2026-05-16, 300.25
+Alice Smith, 2026-05-17, 75.00
+David Miller, 2026-05-17, 120.00
